@@ -1,250 +1,118 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Site web professionnel moderne et responsive">
-    <meta name="keywords" content="entreprise, services, business, site web">
-    <meta name="author" content="Votre Entreprise">
-
-    <title>Mon Entreprise</title>
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Site web professionnel moderne et responsive">
+<title>METONOIA - Site Vitrine</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- HEADER -->
-    <header>
-        <div class="container navbar">
-            <div class="logo">
-                <h2>METONOIA</h2>
-            </div>
+<header>
+<div class="container navbar">
+<div class="logo"><h2>METONOIA</h2></div>
+<nav>
+<ul>
+<li><a href="#hero">Accueil</a></li>
+<li><a href="#about">À propos</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Galerie</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<a href="#contact" class="btn-nav">Contact</a>
+</div>
+</header>
 
-            <nav>
-                <ul>
-                    <li><a href="#hero">Accueil</a></li>
-                    <li><a href="#about">À propos</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#gallery">Galerie</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
+<section id="hero" class="hero">
+<div class="hero-content">
+<h1>Construisons votre succès digital</h1>
+<p>Des solutions innovantes et professionnelles pour accompagner votre croissance.</p>
+<div class="hero-buttons">
+<a href="#services" class="btn-primary">Nos Services</a>
+<a href="#contact" class="btn-secondary">Demander un devis</a>
+</div>
+</div>
+</section>
 
-            <a href="#contact" class="btn-nav">Contact</a>
-        </div>
-    </header>
+<section id="about" class="about container">
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="A propos">
+</div>
+<div class="about-content">
+<h2>À Propos de Nous</h2>
+<p>Nous accompagnons les entreprises dans leur transformation digitale grâce à des solutions modernes et adaptées à leurs besoins.</p>
+<ul>
+<li><i class="fa-solid fa-check"></i> Équipe expérimentée</li>
+<li><i class="fa-solid fa-check"></i> Support professionnel</li>
+<li><i class="fa-solid fa-check"></i> Solutions innovantes</li>
+<li><i class="fa-solid fa-check"></i> Satisfaction garantie</li>
+</ul>
+</div>
+</section>
 
-    <!-- HERO -->
-    <section id="hero" class="hero">
-        <div class="hero-content">
-            <h1>Construisons votre succès digital</h1>
-            <p>
-                Des solutions innovantes et professionnelles
-                pour accompagner votre croissance.
-            </p>
+<section id="services" class="services">
+<div class="container">
+<h2 class="section-title">Nos Services</h2>
+<div class="service-grid">
+<div class="card"><i class="fa-solid fa-laptop-code"></i><h3>Développement Web</h3><p>Sites web modernes et performants.</p></div>
+<div class="card"><i class="fa-solid fa-mobile-screen"></i><h3>Applications Mobiles</h3><p>Applications Android et iOS adaptées à vos besoins.</p></div>
+<div class="card"><i class="fa-solid fa-chart-line"></i><h3>Marketing Digital</h3><p>Développez votre visibilité en ligne.</p></div>
+<div class="card"><i class="fa-solid fa-shield-halved"></i><h3>Cybersécurité</h3><p>Protection de vos données et infrastructures.</p></div>
+<div class="card"><i class="fa-solid fa-cloud"></i><h3>Cloud Computing</h3><p>Solutions cloud fiables et évolutives.</p></div>
+<div class="card"><i class="fa-solid fa-headset"></i><h3>Support Technique</h3><p>Assistance rapide et efficace.</p></div>
+<div class="card"><i class="fa-solid fa-graduation-cap"></i><h3>Formation Informatique</h3><p>Formations pratiques en bureautique et programmation.</p></div>
+<div class="card"><i class="fa-solid fa-database"></i><h3>Gestion de Bases de Données</h3><p>Conception et sécurisation des bases de données.</p></div>
+<div class="card"><i class="fa-solid fa-camera"></i><h3>Création de Contenus</h3><p>Production de visuels et contenus digitaux.</p></div>
+</div>
+</div>
+</section>
 
-            <div class="hero-buttons">
-                <a href="#services" class="btn-primary">Nos Services</a>
-                <a href="#contact" class="btn-secondary">Demander un devis</a>
-            </div>
-        </div>
-    </section>
+<section class="testimonials container">
+<h2 class="section-title">Témoignages</h2>
+<div class="testimonial-grid">
+<div class="testimonial"><img src="https://randomuser.me/api/portraits/men/32.jpg"><h4>Jean Mukasa</h4><p>Excellent service et équipe très professionnelle.</p></div>
+<div class="testimonial"><img src="https://randomuser.me/api/portraits/women/44.jpg"><h4>Sarah Kamali</h4><p>Notre activité a fortement progressé grâce à eux.</p></div>
+<div class="testimonial"><img src="https://randomuser.me/api/portraits/men/67.jpg"><h4>Patrick Bahati</h4><p>Travail de qualité et respect des délais.</p></div>
+</div>
+</section>
 
-    <!-- ABOUT -->
-    <section id="about" class="about container">
-        <div class="about-image">
-            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="À propos">
-        </div>
+<section id="gallery" class="gallery">
+<h2 class="section-title">Galerie</h2>
+<div class="gallery-grid">
+<img src="https://picsum.photos/500/400?1">
+<img src="https://picsum.photos/500/400?2">
+<img src="https://picsum.photos/500/400?3">
+<img src="https://picsum.photos/500/400?4">
+<img src="https://picsum.photos/500/400?5">
+<img src="https://picsum.photos/500/400?6">
+</div>
+</section>
 
-        <div class="about-content">
-            <h2>À Propos de Nous</h2>
+<section id="contact" class="contact">
+<div class="container">
+<h2 class="section-title">Contactez-nous</h2>
+<form>
+<input type="text" placeholder="Nom complet">
+<input type="email" placeholder="Adresse Email">
+<input type="tel" placeholder="Téléphone">
+<textarea rows="6" placeholder="Votre message"></textarea>
+<button type="submit">Envoyer le message</button>
+</form>
+</div>
+</section>
 
-            <p>
-                Nous accompagnons les entreprises dans leur
-                transformation digitale grâce à des solutions
-                modernes et adaptées à leurs besoins.
-            </p>
-
-            <ul>
-                <li><i class="fa-solid fa-check"></i> Équipe expérimentée</li>
-                <li><i class="fa-solid fa-check"></i> Support professionnel</li>
-                <li><i class="fa-solid fa-check"></i> Solutions innovantes</li>
-                <li><i class="fa-solid fa-check"></i> Satisfaction garantie</li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section id="services" class="services">
-        <div class="container">
-
-            <h2 class="section-title">Nos Services</h2>
-
-            <div class="service-grid">
-
-                <div class="card">
-                    <i class="fa-solid fa-laptop-code"></i>
-                    <h3>Développement Web</h3>
-                    <p>Sites web modernes et performants.</p>
-                </div>
-
-                <div class="card">
-                    <i class="fa-solid fa-mobile-screen"></i>
-                    <h3>Applications Mobiles</h3>
-                    <p>Applications Android et iOS adaptées à vos besoins.</p>
-                </div>
-
-                <div class="card">
-                    <i class="fa-solid fa-chart-line"></i>
-                    <h3>Marketing Digital</h3>
-                    <p>Développez votre visibilité en ligne.</p>
-                </div>
-
-                <div class="card">
-                    <i class="fa-solid fa-shield-halved"></i>
-                    <h3>Cybersécurité</h3>
-                    <p>Protection de vos données et infrastructures.</p>
-                </div>
-
-                <div class="card">
-                    <i class="fa-solid fa-cloud"></i>
-                    <h3>Cloud Computing</h3>
-                    <p>Solutions cloud fiables et évolutives.</p>
-                </div>
-
-                <div class="card">
-                    <i class="fa-solid fa-headset"></i>
-                    <h3>Support Technique</h3>
-                    <p>Assistance rapide et efficace.</p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- TESTIMONIALS -->
-    <section class="testimonials container">
-
-        <h2 class="section-title">Témoignages</h2>
-
-        <div class="testimonial-grid">
-
-            <div class="testimonial">
-                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
-                <h4>Jean Mukasa</h4>
-                <p>
-                    Excellent service et équipe très professionnelle.
-                </p>
-            </div>
-
-            <div class="testimonial">
-                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
-                <h4>Sarah Kamali</h4>
-                <p>
-                    Notre activité a fortement progressé grâce à eux.
-                </p>
-            </div>
-
-            <div class="testimonial">
-                <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="">
-                <h4>Patrick Bahati</h4>
-                <p>
-                    Travail de qualité et respect des délais.
-                </p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- GALLERY -->
-    <section id="gallery" class="gallery">
-
-        <h2 class="section-title">Galerie</h2>
-
-        <div class="gallery-grid">
-
-            <img src="https://picsum.photos/500/400?1" alt="">
-            <img src="https://picsum.photos/500/400?2" alt="">
-            <img src="https://picsum.photos/500/400?3" alt="">
-            <img src="https://picsum.photos/500/400?4" alt="">
-            <img src="https://picsum.photos/500/400?5" alt="">
-            <img src="https://picsum.photos/500/400?6" alt="">
-
-        </div>
-
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="contact">
-
-        <div class="container">
-
-            <h2 class="section-title">Contactez-nous</h2>
-
-            <form>
-
-                <input type="text" placeholder="Nom complet">
-
-                <input type="email" placeholder="Adresse Email">
-
-                <input type="tel" placeholder="Téléphone">
-
-                <textarea rows="6" placeholder="Votre message"></textarea>
-
-                <button type="submit">
-                    Envoyer le message
-                </button>
-
-            </form>
-
-        </div>
-
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-
-        <div class="container footer-content">
-
-            <div>
-                <h3>Mon Entreprise</h3>
-                <p>contact@entreprise.com</p>
-                <p>+243 000 000 000</p>
-            </div>
-
-            <div>
-                <h3>Liens Rapides</h3>
-                <p>Accueil</p>
-                <p>Services</p>
-                <p>Contact</p>
-            </div>
-
-            <div>
-                <h3>Réseaux Sociaux</h3>
-
-                <div class="socials">
-                    <a href="#"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-x-twitter"></i></a>
-                </div>
-
-            </div>
-
-        </div>
-
-        <div class="copyright">
-            © 2026 Mon Entreprise - Tous droits réservés.
-        </div>
-
-    </footer>
+<footer>
+<div class="container footer-content">
+<div><h3>Mon Entreprise</h3><p>contact@entreprise.com</p><p>+243 000 000 000</p></div>
+<div><h3>Liens Rapides</h3><p>Accueil</p><p>Services</p><p>Contact</p></div>
+<div><h3>Réseaux Sociaux</h3><div class="socials"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div>
+</div>
+<div class="copyright">© 2026 Mon Entreprise - Tous droits réservés.</div>
+</footer>
 
 </body>
 </html>
